@@ -3,7 +3,7 @@ from django.contrib.auth.models import User
 
 
 MEAL_TYPE = (
-    ("starters", "starters"),
+    ("starters", "Starters"),
     ("salad", "Salad"),
     ("main_dishes", "Main_Dishes"),
     ("desserts", "Desserts")
